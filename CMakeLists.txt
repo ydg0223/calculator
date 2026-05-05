@@ -26,6 +26,8 @@ file(GLOB SRC_FILES
     "${PROJECT_SOURCE_DIR}/src/*.cpp"
 )
 
+set(CMAKE_AUTOUIC_SEARCH_PATHS "${CMAKE_CURRENT_SOURCE_DIR}/resource")
+set(UI_FILES "${PROJECT_SOURCE_DIR}/resource/mainwindow.ui")
 set(RC_FILES "${PROJECT_SOURCE_DIR}/icon_config.rc" "${PROJECT_SOURCE_DIR}/res_config.qrc")
 
 
@@ -33,6 +35,7 @@ set(RC_FILES "${PROJECT_SOURCE_DIR}/icon_config.rc" "${PROJECT_SOURCE_DIR}/res_c
 add_executable(${PROJECT_NAME}
     ${SRC_FILES}
     ${HEADER_FILES}
+    ${UI_FILES}
     #${RC_FILES}
 )
 
